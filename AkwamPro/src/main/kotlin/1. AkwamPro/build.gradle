@@ -1,0 +1,9 @@
+version = 1
+
+cloudstream {
+    description = "إضافة أكوام الاحترافية"
+    authors = [ "aymen216" ]
+    status = 1
+    tvTypes = [ "Movie", "TvSeries", "Anime" ]
+    language = "ar"
+}
